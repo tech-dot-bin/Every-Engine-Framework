@@ -6,7 +6,6 @@ Every Engine Framework is a comprehensive utility library and framework designed
 <div align="center">
   <img src="https://img.shields.io/badge/version-v0.1.0--alpha-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/badge/environment-StageScript-orange?style=for-the-badge" alt="Environment">
 
   <br><br>
 
