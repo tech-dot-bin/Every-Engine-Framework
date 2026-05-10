@@ -10,10 +10,10 @@ Every Engine Framework is a comprehensive utility library and framework designed
 
   <br><br>
 
-  <a href="https://github.com/USERUL_TAU/REPO_TAU/issues">
+  <a href="https://github.com/tech-dot-bin/Every-Engine-Framework/issues">
     <img src="https://img.shields.io/badge/Report%20Bug-red?style=flat-square&logo=github" alt="Report Bug">
   </a>
-  <a href="https://ko-fi.com/NUMELE_TAU">
+  <a href="https://ko-fi.com/techdotbin">
     <img src="https://img.shields.io/badge/Donate%20to%20Ko--fi-F16061?style=flat-square&logo=ko-fi&logoColor=white" alt="Donate">
   </a>
 </div>
